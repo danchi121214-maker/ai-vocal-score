@@ -1,0 +1,10 @@
+streamlit
+librosa
+soundfile
+numpy
+matplotlib
+pandas
+numba
+streamlit-audiorecorder
+crepe
+tensorflow
